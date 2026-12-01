@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 Hi, I'm [Name]<br>💻 Building things with code | Learning every day<br>🌱 Currently exploring: [Python / Web Dev / AI]<br>📫 Reach me: manasyadav1910@gmail.com
+👋 Hi, I'm Manas Yadav <br> 💻 Building things with code | Learning every day<br>🌱 Currently exploring: [Python / Web Dev / AI]<br>📫 Reach me: manasyadav1910@gmail.com
 
 
 ## 🌐 Socials:
